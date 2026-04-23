@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASDM 演示站点 - 使用说明</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            line-height: 1.8;
+            color: #333;
+        }
+        h1 { color: #3b82f6; border-bottom: 2px solid #3b82f6; padding-bottom: 10px; }
+        h2 { color: #6366f1; margin-top: 30px; }
+        .command { 
+            background: #f3f4f6; 
+            padding: 10px 20px; 
+            border-radius: 8px; 
+            font-family: monospace;
+            margin: 10px 0;
+        }
+        .key {
+            background: #e5e7eb;
+            padding: 3px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th { background: #f3f4f6; }
+        .tip {
+            background: #dbeafe;
+            border-left: 4px solid #3b82f6;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .open-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.3s;
+        }
+        .open-btn:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <h1>ASDM 演示站点</h1>
+    
+    <p><strong>项目名称：</strong>asdmtest</p>
+    <p><strong>页数：</strong>3 页</p>
+    
+    <p style="text-align: center; margin: 40px 0;">
+        <a href="index.html" class="open-btn">▶ 打开演示站点</a>
+    </p>
+
+    <h2>🎮 操作指南</h2>
+    
+    <h3>鼠标操作</h3>
+    <table>
+        <tr><th>按钮</th><th>功能</th></tr>
+        <tr><td>←</td><td>上一页</td></tr>
+        <tr><td>→</td><td>下一页</td></tr>
+        <tr><td>▶</td><td>自动播放 / 暂停</td></tr>
+        <tr><td>⛶</td><td>全屏模式</td></tr>
+    </table>
+
+    <h3>键盘快捷键</h3>
+    <table>
+        <tr><th>按键</th><th>功能</th></tr>
+        <tr><td class="key">←</td><td>上一页</td></tr>
+        <tr><td class="key">→</td><td>下一页</td></tr>
+        <tr><td class="key">空格</td><td>下一页（兼容播放控制）</td></tr>
+        <tr><td class="key">F</td><td>切换全屏</td></tr>
+        <tr><td class="key">Esc</td><td>退出全屏</td></tr>
+        <tr><td class="key">Home</td><td>跳转到第一页</td></tr>
+        <tr><td class="key">End</td><td>跳转到最后一页</td></tr>
+    </table>
+
+    <div class="tip">
+        💡 <strong>提示：</strong>全屏模式下可以获得最佳的演示效果，建议使用 F11 进入浏览器全屏后，再点击 ⛶ 按钮进入演示站点全屏模式。
+    </div>
+
+    <h2>📁 文件结构</h2>
+    <div class="command">
+        asdmtest/<br>
+        ├── index.html          # 主入口页面<br>
+        ├── css/<br>
+        │   └── presentation.css  # 样式文件<br>
+        ├── js/<br>
+        │   └── presentation.js   # 交互脚本<br>
+        ├── assets/             # 资源目录<br>
+        └── README.html        # 本说明文件
+    </div>
+
+    <h2>🔧 技术特性</h2>
+    <ul>
+        <li>✅ 响应式设计，支持桌面、平板、手机</li>
+        <li>✅ 全屏演示模式</li>
+        <li>✅ 键盘导航控制</li>
+        <li>✅ 自动播放功能</li>
+        <li>✅ 平滑过渡动画</li>
+        <li>✅ 渐变背景设计</li>
+    </ul>
+
+    <h2>📝 自定义修改</h2>
+    <p>如需修改样式或内容：</p>
+    <ul>
+        <li><strong>修改样式：</strong>编辑 <code>css/presentation.css</code></li>
+        <li><strong>修改内容：</strong>编辑 <code>index.html</code> 中的 slide 元素</li>
+        <li><strong>修改交互：</strong>编辑 <code>js/presentation.js</code></li>
+    </ul>
+
+    <hr>
+    <p style="color: #666; font-size: 0.9rem;">
+        本演示站点由 <strong>Markdown转站点工具集</strong> 自动生成<br>
+        工具集版本：v0.0.1
+    </p>
+</body>
+</html>

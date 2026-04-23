@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASDM 演示站点</title>
+    <link rel="stylesheet" href="css/presentation.css">
+</head>
+<body>
+    <div class="presentation-container" id="presentation">
+        <!-- Slide 1: 场景认知能力 -->
+        <div class="slide active" data-slide="1">
+            <div class="slide-content">
+                <h1 class="slide-title">场景认知能力</h1>
+                <div class="slide-body">
+                    <p>为AI提供合适的上下文环境。专业开发者和新手的差别在于知识和经验积累，在AI看来这些都等同于"上下文"。构建有效的上下文是提高AI生成准确性的关键。传统软件工程中保存知识经验的方式（可视化界面、图文展示）不适合AI，AI更适合文本输入。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: 自主执行能力 -->
+        <div class="slide" data-slide="2">
+            <div class="slide-content">
+                <h1 class="slide-title">自主执行能力</h1>
+                <div class="slide-body">
+                    <p>为AI提供合适的工具链。要让AI直接参与开发并解决实际问题，需要把AI生成的内容转化为可交付的成果。传统软件工程中为人设计的可视化工具不适合AI，AI更擅长使用命令行工具，更喜欢文字日志信息。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: 自我迭代能力 -->
+        <div class="slide" data-slide="3">
+            <div class="slide-content">
+                <h1 class="slide-title">自我迭代能力</h1>
+                <div class="slide-body">
+                    <p>保持项目状态同步和工具适配。这些基础能力建成后，需要随着项目发展及时更新，以适应项目的变化，确保体系持续有效。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button class="control-btn prev-btn" id="prevBtn" title="上一页 (←)">←</button>
+        <div class="page-indicator">
+            <span id="currentPage">1</span> / <span id="totalPages">3</span>
+        </div>
+        <button class="control-btn next-btn" id="nextBtn" title="下一页 (→)">→</button>
+        <button class="control-btn play-btn" id="playBtn" title="播放/暂停 (空格)">▶</button>
+        <button class="control-btn fullscreen-btn" id="fullscreenBtn" title="全屏 (F)">⛶</button>
+    </div>
+
+    <!-- Keyboard hint -->
+    <div class="keyboard-hint">
+        <span>← →</span> 切换页面 | <span>空格</span> 播放/暂停 | <span>F</span> 全屏 | <span>Esc</span> 退出全屏
+    </div>
+
+    <script src="js/presentation.js"></script>
+</body>
+</html>
